@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta
+      name="description"
+      content="Count words and characters, convert text to upper or lower case, with a dark mode."
+    />
+    <link rel="manifest" href="/manifest.json" />
+    <title>Word Counter</title>
+    <script>
+      try {
+        if (localStorage.getItem("mode") === "dark") {
+          document.documentElement.setAttribute("data-bs-theme", "dark");
+        }
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
