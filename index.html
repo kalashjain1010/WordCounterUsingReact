@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Word Counter · words, characters, reading time and keyword density</title>
+    <meta
+      name="description"
+      content="Free word and character counter with reading time, X/LinkedIn/meta limits, keyword density, readability, case tools and autosave. Your text never leaves your browser."
+    />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#131312" media="(prefers-color-scheme: dark)" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Word Counter" />
+    <meta property="og:description" content="Count words and characters, hit X/LinkedIn/meta limits, check readability and keyword density. Private and free." />
+    <meta property="og:url" content="https://regal-profiterole-d32bda.netlify.app/" />
+    <meta property="og:image" content="https://regal-profiterole-d32bda.netlify.app/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <script>
+      try {
+        var t = localStorage.getItem("word-counter:theme") || (localStorage.getItem("mode") === "dark" ? "dark" : "");
+        if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
